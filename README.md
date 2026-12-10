@@ -1,5 +1,5 @@
 # Ex02 Django ORM Web Application
-## Date: 26-11-26
+## Date: 12 - 10 - 26
 
 ## AIM
 To develop a Django Application to store and retrieve data from a Vehicle Service Database platform using Object Relational Mapping(ORM).
@@ -102,6 +102,9 @@ class VehicleService(models.Model):
 ## OUTPUT
 
 ![alt text](<Screenshot 2026-11-26 101339.png>)
+
+<img width="1912" height="1025" alt="image" src="https://github.com/user-attachments/assets/662183e9-bfc4-437f-b06c-0162d6abe0b6" />
+
 
 
 ## RESULT
